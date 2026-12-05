@@ -22,10 +22,10 @@ This project predicts which borrowers are likely to default on their loan, using
 
 ## Main results (test set)
 
-- Accuracy: 0.74
-- Recall for defaults: 0.76
+- Accuracy: 0.76
+- Recall for defaults: 0.70
 - Main factors: job stability, debt to income ratio and credit card debt.
-- Possible bias against customers under 30 (disparate impact ratio 0.77).
+- Fairness: disparate impact ratio of 0.83 for age (close to the 0.8 limit), and more false positives for customers with higher education (0.28 vs 0.14).
 
 ## How to run
 
