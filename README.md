@@ -1,4 +1,4 @@
-# Loan Default Prediction (Lesson 11)
+# Loan Default Prediction (Assignment 15)
 
 **Student:** NGOUADJIO Jospin
 
@@ -8,7 +8,7 @@ This project predicts which borrowers are likely to default on their loan, using
 
 | File | Description |
 |------|-------------|
-| `Lesson_11_Loan_Default_NGOUADJIO_Jospin.ipynb` | Colab notebook with all the code and results |
+| `Assignment_15_Loan_Default_NGOUADJIO_Jospin.ipynb` | Colab notebook with all the code and results |
 | `bank-loan.csv` | Dataset |
 | `README.md` | This file |
 
